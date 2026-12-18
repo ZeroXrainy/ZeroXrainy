@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✨ ZeroXrainy
+#  ZeroXrainy
 
 ## 热爱二次元的计算机专业学生
 
