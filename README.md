@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ZeroXrainy/ZeroXrainy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ✨ ZeroXrainy
 
-Here are some ideas to get you started:
+**热爱二次元的计算机专业学生**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 关于我
+
+计算机专业在读，二次元爱好者。
+
+日常在代码和番剧之间来回切换，这里放一些自己折腾出来的东西。
+
+## 找到我
+
+- GitHub：[@ZeroXrainy](https://github.com/ZeroXrainy)
